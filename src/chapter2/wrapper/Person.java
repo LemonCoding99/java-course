@@ -1,4 +1,4 @@
 package chapter2.wrapper;
 
-public class person {
+public class Person {
 }

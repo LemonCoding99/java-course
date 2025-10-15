@@ -1,6 +1,4 @@
-package chapter3.exeption;
-
-import jdk.nashorn.internal.runtime.ECMAException;
+package chapter3.exception;
 
 public class ExceptionPractice {
 

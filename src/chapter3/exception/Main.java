@@ -1,4 +1,4 @@
-package chapter3.exeption;
+package chapter3.exception;
 
 public class Main {
     public static void main(String[] args) {

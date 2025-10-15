@@ -1,4 +1,4 @@
-package chapter2.abstraction;
+package chapter2.abstraction.v1;
 
 public class Cat implements Animal{
 
@@ -15,5 +15,4 @@ public class Cat implements Animal{
 public void scratch() {
     System.out.println("스크래치");
 }
-
 }

@@ -1,4 +1,24 @@
 package chapter2.capsulation.v2;
 
+// 로봇을 걷게 만들자!
 public class Robot {
+    private boolean leftLeg;
+    private boolean  rightLeg;
+    private boolean  rightArm;
+    private boolean leftArm;
+
+//    public void setLeftLeg(boolean leftLeg) {
+//        this.leftLeg = leftLeg;
+//    }
+//    public void setRightLeg(boolean rightLeg) {
+//        this.rightLeg = rightLeg;
+//    }
+
+    // 의미있는 세터
+    public void walk(boolean power) {
+        this.leftLeg = power;
+        this.rightArm = power;
+        this.rightLeg = power;
+        this.leftArm = power;
+    }
 }
